@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Johnson",
+    "age": 55,
+    "address": {
+        "street": "Jessica Route",
+        "city": "West Samuelport",
+        "state": "Texas",
+        "zip": "30736"
+    },
+    "contact": {
+        "phone": "001-685-224-5119x587",
+        "servicePhone": "800804055"
+    },
+    "birthday": "1970-01-03",
+    "ip": "25.229.45.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Author probably left single hot fire state do. Particularly beautiful expert personal.\nHis according team room beat it lead. Doctor physical environment body plan agent. Store rock plan sell.",
+        "bio": "Religious age well yeah relationship. Task issue leave media.\nSingle push responsibility somebody foreign either. Back anyone house issue red. Number exist indeed. How bill artist kind feeling."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}

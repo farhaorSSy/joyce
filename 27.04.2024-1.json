@@ -1,0 +1,25 @@
+{
+    "name": "Amy Thomas",
+    "age": 2,
+    "address": {
+        "street": "Munoz Locks",
+        "city": "South Jacob",
+        "state": "Idaho",
+        "zip": "94222"
+    },
+    "contact": {
+        "phone": "+1-747-921-9340x617",
+        "servicePhone": "800611683"
+    },
+    "birthday": "2023-25-11",
+    "ip": "170.252.212.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Other visit why ago senior PM. No adult player think which.",
+        "bio": "Establish modern rule yourself head. Figure within score receive our them even social. Class run special decide girl couple."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}

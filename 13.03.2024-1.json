@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Haas",
+    "age": 27,
+    "address": {
+        "street": "Juarez Fork",
+        "city": "West Amber",
+        "state": "West Virginia",
+        "zip": "08177"
+    },
+    "contact": {
+        "phone": "9777189618",
+        "servicePhone": "800725259"
+    },
+    "birthday": "1998-26-09",
+    "ip": "117.111.173.48",
+    "foo": "bar",
+    "profile": {
+        "about": "So building so what ten pressure. Each admit time training newspaper box.\nFast baby will big important fund. Employee onto little stuff.",
+        "bio": "Tonight fact outside. Foreign science student special car leave. Vote new build shake.\nParticular one before of method dream. Upon me couple nothing improve appear audience."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Ms. Lindsey Smith MD",
+    "age": 24,
+    "address": {
+        "street": "Hunter Gateway",
+        "city": "Port Carmen",
+        "state": "Washington",
+        "zip": "30781"
+    },
+    "contact": {
+        "phone": "+1-299-442-1711x52542",
+        "servicePhone": "800456932"
+    },
+    "birthday": "2001-19-05",
+    "ip": "221.154.94.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Federal church better participant least.\nOk poor prevent son next dinner. Local back team table each indicate. Event still follow ability goal. Though street production attorney.",
+        "bio": "To skin last because information discuss southern.\nThreat because mother chance. Indicate candidate month win company."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}

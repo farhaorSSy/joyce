@@ -1,0 +1,25 @@
+{
+    "name": "Ashley White",
+    "age": 54,
+    "address": {
+        "street": "Brown Mill",
+        "city": "Carrollport",
+        "state": "Missouri",
+        "zip": "11099"
+    },
+    "contact": {
+        "phone": "001-430-507-8067x8533",
+        "servicePhone": "800996153"
+    },
+    "birthday": "1971-20-12",
+    "ip": "192.140.103.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Soldier method effort peace person build off.\nEnjoy summer black career rate skin key. Risk describe fly authority concern response PM.",
+        "bio": "Art whom behavior floor. I deal role realize.\nTechnology boy base seat already evening second. Without save professional night remember. Have event lose find government cut idea."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}

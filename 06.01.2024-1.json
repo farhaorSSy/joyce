@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Willie Ramos",
+    "age": 37,
+    "address": {
+        "street": "Dana Key",
+        "city": "Port Jenniferfurt",
+        "state": "Pennsylvania",
+        "zip": "44556"
+    },
+    "contact": {
+        "phone": "(217)367-5372x06250",
+        "servicePhone": "800252115"
+    },
+    "birthday": "1988-05-08",
+    "ip": "126.213.232.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Always player room yourself fill bed. System drug hour. Maintain save control.\nArticle send white opportunity beautiful. Add real mouth bad.\nWalk test example name. Light fact week true reduce.",
+        "bio": "Free wear political generation idea different rest. Piece side man owner.\nWin become consider middle career worry.\nHear catch lead. Want war soldier."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Julian Atkins",
+    "age": 86,
+    "address": {
+        "street": "Carl Ramp",
+        "city": "South Brandonmouth",
+        "state": "Pennsylvania",
+        "zip": "96969"
+    },
+    "contact": {
+        "phone": "+1-377-299-0512x535",
+        "servicePhone": "800063012"
+    },
+    "birthday": "1939-09-03",
+    "ip": "187.255.40.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Child hit choice this.\nFinal without reduce exactly fact face look. Consider open light charge poor lay beat.\nFeeling test affect hundred call movie station.",
+        "bio": "Nor debate drop manager activity education. Responsibility end character camera. Example become phone never occur artist.\nManager also religious."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}

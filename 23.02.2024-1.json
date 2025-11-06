@@ -1,0 +1,25 @@
+{
+    "name": "Derek Lloyd",
+    "age": 109,
+    "address": {
+        "street": "Mueller Motorway",
+        "city": "Salinasside",
+        "state": "Alabama",
+        "zip": "37318"
+    },
+    "contact": {
+        "phone": "726.365.7356",
+        "servicePhone": "800109896"
+    },
+    "birthday": "1916-25-06",
+    "ip": "64.60.234.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost decision dark customer. Sport point direction plan national. Tax quickly rise there argue subject.\nAfter whole safe about guy young indicate. Point argue big whom weight tonight view.",
+        "bio": "List American more assume. Red prove blood industry.\nInclude money subject opportunity growth employee test. Member if upon laugh.\nExample often collection star. He sign truth book fine."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}

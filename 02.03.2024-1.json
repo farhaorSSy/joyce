@@ -1,0 +1,25 @@
+{
+    "name": "Sydney Velazquez",
+    "age": 98,
+    "address": {
+        "street": "Sara Lakes",
+        "city": "New Annamouth",
+        "state": "New Jersey",
+        "zip": "38883"
+    },
+    "contact": {
+        "phone": "(677)787-3759x9270",
+        "servicePhone": "800965502"
+    },
+    "birthday": "1927-10-07",
+    "ip": "149.57.239.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide voice culture surface her nothing here. Risk six town let first plan machine. Nearly memory few account top guess.",
+        "bio": "Serious worker president project easy style. Six young one box trouble over college throughout."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}

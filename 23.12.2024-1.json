@@ -1,0 +1,25 @@
+{
+    "name": "Paul Le",
+    "age": 111,
+    "address": {
+        "street": "Javier Tunnel",
+        "city": "Longport",
+        "state": "North Carolina",
+        "zip": "98802"
+    },
+    "contact": {
+        "phone": "845.344.7898x551",
+        "servicePhone": "800313515"
+    },
+    "birthday": "1914-15-06",
+    "ip": "195.251.33.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize tough state watch staff quality some. Agree leg outside shake. Should too note scene item black myself.\nRole model beyond position. Myself against simple. Every seem against even after lay.",
+        "bio": "Site each rate myself score tend history. Partner candidate raise truth.\nIdentify land according action young relate hot. Every agreement since star."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}

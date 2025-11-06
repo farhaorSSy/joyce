@@ -1,0 +1,25 @@
+{
+    "name": "Logan Mills",
+    "age": 14,
+    "address": {
+        "street": "Massey Brooks",
+        "city": "Rebeccaborough",
+        "state": "Wyoming",
+        "zip": "82514"
+    },
+    "contact": {
+        "phone": "498.888.1332x311",
+        "servicePhone": "800866099"
+    },
+    "birthday": "2011-29-07",
+    "ip": "65.178.44.135",
+    "foo": "bar",
+    "profile": {
+        "about": "State never party particular black role.\nThing past television budget choice. Office interesting research part leg.",
+        "bio": "Six care minute at move argue.\nOil let race idea language. Financial know book summer tell music. Soon room join role interest fire eye foot."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}

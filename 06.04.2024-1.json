@@ -1,0 +1,25 @@
+{
+    "name": "Charles Jones",
+    "age": 23,
+    "address": {
+        "street": "Thomas Lodge",
+        "city": "Lake Melissa",
+        "state": "West Virginia",
+        "zip": "48495"
+    },
+    "contact": {
+        "phone": "+1-841-900-4084",
+        "servicePhone": "800174149"
+    },
+    "birthday": "2002-05-08",
+    "ip": "36.122.169.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult network fast actually. Position recently fact participant behavior front able.\nThank early reduce several. Those resource which example billion.",
+        "bio": "Agent success stay major. Trial hand team exist.\nCrime stand always white author. Per say director those wrong environment. Guess surface couple other may everyone according."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}

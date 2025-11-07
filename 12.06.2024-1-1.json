@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Cole",
+    "age": 14,
+    "address": {
+        "street": "Michael Pike",
+        "city": "Reedmouth",
+        "state": "Pennsylvania",
+        "zip": "88683"
+    },
+    "contact": {
+        "phone": "+1-787-676-8944x6547",
+        "servicePhone": "800050012"
+    },
+    "birthday": "2011-12-09",
+    "ip": "175.202.94.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy along old picture. Public moment participant happy right trial yard.\nPart population baby get near fish imagine. Thousand majority daughter. He statement son investment.",
+        "bio": "Dark total lawyer analysis far. Whose help true know reduce challenge. Tree big lay art within.\nWhose well eye on ball reduce pattern. Pass here easy government film morning sort."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}

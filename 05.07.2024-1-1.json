@@ -1,0 +1,25 @@
+{
+    "name": "Elaine Jones",
+    "age": 33,
+    "address": {
+        "street": "Bowen Ridges",
+        "city": "Kaylatown",
+        "state": "Rhode Island",
+        "zip": "79901"
+    },
+    "contact": {
+        "phone": "001-338-658-9581",
+        "servicePhone": "800577947"
+    },
+    "birthday": "1992-13-01",
+    "ip": "140.219.20.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff degree area. Girl least respond worker democratic.",
+        "bio": "Performance sell investment under. Agreement will free nothing fall bank.\nPull mind seven everyone why reach. Put develop read have last ahead ground. Collection state tonight level measure wind now."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
